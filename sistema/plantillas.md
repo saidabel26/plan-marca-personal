@@ -1,0 +1,147 @@
+# Plantillas
+
+Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuando hace falta uno nuevo. Todo lo que va entre `<>` se sustituye.
+
+## `perfil/perfil.md`
+
+```markdown
+# Perfil de <nombre>
+
+## Quién es
+<profesión, especialidad, nivel, formación relevante>
+
+## Objetivo
+<qué quiere conseguir con su presencia digital>
+
+## Público
+<a quién quiere llegar y qué reacción busca>
+
+## La frase que lo define
+- **Frase elegida:** <frase> (D-NN)
+- **Cómo se usa:** sobre todo como criterio para decidir qué mostrar y qué destacar.
+
+## Roles o clientes a los que aspira
+| Rol o cliente | Qué puede demostrar hoy | Qué le falta |
+|---|---|---|
+
+## Principios
+<lo que debe respetar toda mejora: estilo, tono, qué evitar>
+
+## Cómo se sabe que funcionó
+### Registro de cifras
+| Fecha | Momento | Periodo | Visitas | Otras cifras |
+|---|---|---|---|---|
+
+### Registro de contactos
+| Fecha | Quién o qué | Por qué canal llegó |
+|---|---|---|
+```
+
+## `perfil/preferencias.md`
+
+```markdown
+# Preferencias de <nombre>
+
+## Comunicación
+- Idioma: <idioma>
+- <otras preferencias>
+
+## Repos y publicación
+- <cómo se hacen los commits, qué cuenta usar, qué no se publica>
+
+## Calidad
+- <modelo de IA preferido, dispositivos donde todo debe funcionar, etc.>
+
+## Dónde está cada cosa
+| Qué | Dónde |
+|---|---|
+```
+
+## `perfil/canales.md`
+
+```markdown
+# Canales
+
+| Canal | Enlace | Para qué lo usa | Última revisión |
+|---|---|---|---|
+
+## Trabajo sin publicar
+| Trabajo | Dónde está | Área | ¿Se publica? |
+|---|---|---|---|
+```
+
+## `fases/TABLERO.md`
+
+```markdown
+# Tablero de fases
+
+| # | Fase | Estado | Tamaño | Depende de | Archivo |
+|---|---|---|---|---|---|
+```
+
+## `fases/fase-NN-<tema>.md`
+
+```markdown
+# Fase N — <título>
+
+- **Estado:** `pendiente`
+- **Tamaño:** <pequeño, mediano o grande>
+- **Depende de:** <nada, o qué>
+- **Dónde:** <repo, canal o carpeta>
+
+## Objetivo
+<qué se busca y por qué, con las palabras del usuario>
+
+## Tareas
+
+### FN-T1 · <título>
+- **Estado:** `pendiente`
+- **Qué:** <lo que hay que hacer>
+- **Dónde:** <archivos, páginas o canales que se tocan>
+- **Hecho cuando:** <condiciones comprobables>
+
+## Verificación de la fase
+<cómo se comprueba el conjunto>
+
+## Revisión del usuario
+<el usuario anota aquí lo que aprueba, lo que quiere cambiar y la fecha>
+```
+
+## `BUZON.md`
+
+```markdown
+# Buzón de ideas
+
+| ID | Fecha | Idea | Origen | Destino |
+|---|---|---|---|---|
+```
+
+## `DECISIONES.md`
+
+```markdown
+# Decisiones
+
+## Preguntas abiertas
+| ID | Pregunta | Afecta a | Estado |
+|---|---|---|---|
+
+## Decisiones tomadas
+| ID | Fecha | Decisión | Motivo |
+|---|---|---|---|
+```
+
+## `BITACORA.md`
+
+```markdown
+# Bitácora de sesiones
+
+Una entrada por sesión, la más reciente arriba.
+
+## AAAA-MM-DD · <IA y modelo>
+- Modo: <arranque, auditoría, cambio rápido o fase N>
+- Hecho: …
+- A medias: … (qué falta exactamente y dónde se quedó)
+- Probado: … (qué y cómo) / Sin probar: …
+- Publicado o enviado: … (o «nada»)
+- Cambios al plan: …
+```
