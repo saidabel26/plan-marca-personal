@@ -6,7 +6,7 @@ Arranque: terminado
 Valeria Ortiz. Recién graduada en Estadística (Universidad de Ejemplo, 2022-2026). Busca su primer puesto como analista de datos junior. Sabe Python (pandas), SQL básico y Power BI. Hizo prácticas en una empresa de distribución (feb.-jun. 2026), donde preparaba los informes semanales de ventas.
 
 ## Objetivo
-Conseguir su primer empleo como analista de datos junior en los próximos 4 meses (antes de marzo de 2027).
+Conseguir su primer empleo como analista de datos junior en los próximos 4 meses.
 
 ## Público
 Reclutadores y responsables de equipos de datos de empresas medianas. Quiere que piensen que «sabe estadística de verdad y puede aportar desde el primer día».
@@ -30,7 +30,7 @@ Reclutadores y responsables de equipos de datos de empresas medianas. Quiere que
 ### Registro de cifras
 | Fecha | Momento (por ejemplo, antes de la F2) | Periodo | Visitas o visualizaciones | Otras cifras |
 |---|---|---|---|---|
-| 2026-11-03 | Arranque | — | sin datos | Valeria no tiene cifras de sus canales |
+| Día 1 | Arranque | — | sin datos | Valeria no tiene cifras de sus canales |
 
 ### Registro de contactos
 | Fecha | Quién o qué | Por qué canal llegó |

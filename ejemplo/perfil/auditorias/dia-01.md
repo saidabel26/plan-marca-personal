@@ -1,8 +1,8 @@
-# Auditoría · 2026-11-03
+# Auditoría · Día 1
 
 Primera auditoría, justo después del arranque. Pregunta de fondo: qué le falta para conseguir su primer empleo como analista de datos junior.
 
-**Fuentes:** la IA no tiene navegador. Todo sale de lo que pegó Valeria: el texto de su perfil de LinkedIn, la lista de sus repos de GitHub con lo que contiene cada uno y su CV (`perfil/archivos/cv-original-2026-11-03.md`). No se ha visto ningún canal directamente.
+**Fuentes:** la IA no tiene navegador. Todo sale de lo que pegó Valeria: el texto de su perfil de LinkedIn, la lista de sus repos de GitHub con lo que contiene cada uno y su CV (`perfil/archivos/cv-original-dia-01.md`). No se ha visto ningún canal directamente.
 
 ## Diagnóstico
 

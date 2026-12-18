@@ -1,4 +1,4 @@
-# CV de Valeria Ortiz · versión F1 (2026-11-10)
+# CV de Valeria Ortiz · versión F1 (día 8)
 
 Preparado en la tarea F1-T1. Valeria lo pasa a su Word (la IA no edita .docx en esta sesión) y lo exporta a PDF.
 

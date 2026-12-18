@@ -2,7 +2,7 @@
 
 Extractos de las tres sesiones de Valeria Ortiz (persona ficticia). Lo que dijo Valeria va entre comillas; lo que respondió la IA, resumido.
 
-## Sesión 1 · 2026-11-03 · Arranque y auditoría
+## Sesión 1 · Día 1 · Arranque y auditoría
 
 **Valeria:** «Hola, quiero conseguir mi primer trabajo como analista de datos.»
 
@@ -37,9 +37,9 @@ Extractos de las tres sesiones de Valeria Ortiz (persona ficticia). Lo que dijo 
 
 **Valeria:** «Quiero la fase del CV y LinkedIn, y la del proyecto de regresión. Los proyectos nuevos y lo de los repos, para más adelante. Las cifras también, ahora no me apetece. Kaggle y la web, no.» Pide guardar el informe.
 
-**IA:** guarda `perfil/auditorias/2026-11-03.md`; anota D-02 y D-03; crea F1 y F2 con sus tareas en `pendiente`, se las enseña y deja una pregunta abierta (P-01: ¿repo actual o nuevo?); pasa cuatro propuestas al buzón (B-01 a B-04). Lo descartado no se anota. Cierra la entrada de la bitácora.
+**IA:** guarda `perfil/auditorias/dia-01.md`; anota D-02 y D-03; crea F1 y F2 con sus tareas en `pendiente`, se las enseña y deja una pregunta abierta (P-01: ¿repo actual o nuevo?); pasa cuatro propuestas al buzón (B-01 a B-04). Lo descartado no se anota. Cierra la entrada de la bitácora.
 
-## Sesión 2 · 2026-11-10 · Fase 1
+## Sesión 2 · Día 8 · Fase 1
 
 **Valeria:** «Haz la fase 1.»
 
@@ -52,7 +52,7 @@ Extractos de las tres sesiones de Valeria Ortiz (persona ficticia). Lo que dijo 
 
 **Valeria:** «Adelante.» Responde: automatizó el informe semanal de ventas con pandas y un dashboard de Power BI; pasó de unas 8 horas a unas 2, según su estimación revisada con su tutora; encontró clientes duplicados. «El nombre de la empresa sí; cifras de ventas y clientes, no» → D-04. Del proyecto: lineal, Ridge y Lasso con validación cruzada; el mejor, Lasso, con R² = 0,81.
 
-**IA:** escribe el CV (`cv-2026-11-10.md`, 326 palabras) y marca F1-T1. Avisa de lo que no tiene respaldo: Python lo tendrá con la F2; SQL no tiene prueba pública (B-01, B-03); Power BI solo está en las prácticas, que no se pueden enseñar (B-04); el R² se comprobará en la F2. Valeria da el visto bueno al CV. Escribe los textos de LinkedIn (`linkedin-2026-11-10.md`) y marca F1-T2. Deja en el buzón una idea que no le pidieron (B-05: «Open to Work»).
+**IA:** escribe el CV (`cv-dia-08.md`, 326 palabras) y marca F1-T1. Avisa de lo que no tiene respaldo: Python lo tendrá con la F2; SQL no tiene prueba pública (B-01, B-03); Power BI solo está en las prácticas, que no se pueden enseñar (B-04); el R² se comprobará en la F2. Valeria da el visto bueno al CV. Escribe los textos de LinkedIn (`linkedin-dia-08.md`) y marca F1-T2. Deja en el buzón una idea que no le pidieron (B-05: «Open to Work»).
 
 **IA, antes de que publique:** le enseña el contenido exacto y dónde va cada texto:
 - Titular: «Analista de datos junior | Estadística | Python (pandas), SQL y Power BI».
@@ -67,7 +67,7 @@ Pregunta si es exactamente eso lo que va a publicar.
 
 **IA:** anota su aprobación en la F1 y D-05, actualiza el tablero (F1 `terminada`) y cierra la entrada de la bitácora.
 
-## Sesión 3 · 2026-11-17 · ¿Qué hago ahora?
+## Sesión 3 · Día 15 · ¿Qué hago ahora?
 
 **Valeria:** «¿Qué hago ahora?»
 

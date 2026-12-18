@@ -2,14 +2,14 @@
 
 | Canal | Enlace | Para qué lo usa | Última revisión |
 |---|---|---|---|
-| LinkedIn | https://example.com/in/valeria-ortiz | Que la encuentren reclutadores; perfil principal | 2026-11-10 (texto que pegó Valeria tras aplicar la F1; la IA no tiene navegador) |
-| GitHub | https://example.com/github/valeria-ortiz | Enseñar su trabajo con datos | 2026-11-03 (lista de repos y descripción que dio Valeria) |
-| CV | Word en su ordenador; versión de la F1 en `perfil/archivos/cv-2026-11-10.md` | Candidaturas | 2026-11-10 |
+| LinkedIn | https://example.com/in/valeria-ortiz | Que la encuentren reclutadores; perfil principal | Día 8 (texto que pegó Valeria tras aplicar la F1; la IA no tiene navegador) |
+| GitHub | https://example.com/github/valeria-ortiz | Enseñar su trabajo con datos | Día 1 (lista de repos y descripción que dio Valeria) |
+| CV | Word en su ordenador; versión de la F1 en `perfil/archivos/cv-dia-08.md` | Candidaturas | Día 8 |
 
-Estado de partida (2026-11-03):
+Estado de partida (día 1):
 - **LinkedIn:** nombre, foto y titular «Estudiante de Estadística». Sin «Acerca de», sin experiencia, sin aptitudes.
 - **GitHub:** sin biografía. Tres repos de clase: `tarea3`, `proyecto-final-regresion` (solo el notebook de la primera entrega) y `practica-sql`. Notebooks sin README ni conclusiones. Último commit: mayo de 2026.
-- **CV:** una página en Word, copiado en `perfil/archivos/cv-original-2026-11-03.md`.
+- **CV:** una página en Word, copiado en `perfil/archivos/cv-original-dia-01.md`.
 
 ## Trabajo sin publicar
 | Trabajo | Dónde está | Área | ¿Se publica? |

@@ -1,4 +1,4 @@
-# CV original de Valeria (pegado como texto el 2026-11-03)
+# CV original de Valeria (pegado como texto el día 1)
 
 Copia literal del Word que pegó Valeria en el arranque. No se edita: sirve para comparar.
 

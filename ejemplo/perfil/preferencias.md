@@ -21,9 +21,9 @@
 ## Dónde está cada cosa
 | Qué | Dónde |
 |---|---|
-| CV original (Word, pegado como texto el 2026-11-03) | `perfil/archivos/cv-original-2026-11-03.md` |
-| CV reescrito en la F1 | `perfil/archivos/cv-2026-11-10.md` (Valeria lo pasa a su Word) |
-| Textos de LinkedIn de la F1 | `perfil/archivos/linkedin-2026-11-10.md` |
+| CV original (Word, pegado como texto el día 1) | `perfil/archivos/cv-original-dia-01.md` |
+| CV reescrito en la F1 | `perfil/archivos/cv-dia-08.md` (Valeria lo pasa a su Word) |
+| Textos de LinkedIn de la F1 | `perfil/archivos/linkedin-dia-08.md` |
 | Proyecto final de regresión, versión completa | Carpeta en su portátil, fuera de este plan (leerla requiere su permiso) |
 | Análisis de las prácticas | Su portátil. Confidencial: no se lee ni se publica |
 | Auditorías | `perfil/auditorias/` |

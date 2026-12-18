@@ -1,8 +1,8 @@
-# Textos de LinkedIn · versión F1 (2026-11-10)
+# Textos de LinkedIn · versión F1 (día 8)
 
-Preparados en la tarea F1-T2. Los aplica Valeria en su perfil (F1-T3). Se le enseñaron completos, con su sección de destino, y dijo que sí el 2026-11-10.
+Preparados en la tarea F1-T2. Los aplica Valeria en su perfil (F1-T3). Se le enseñaron completos, con su sección de destino, y dijo que sí el día 8.
 
-Mismo titular y misma historia que el CV (`perfil/archivos/cv-2026-11-10.md`). No incluye cifras ni datos de la empresa de las prácticas (D-04).
+Mismo titular y misma historia que el CV (`perfil/archivos/cv-dia-08.md`). No incluye cifras ni datos de la empresa de las prácticas (D-04).
 
 ---
 

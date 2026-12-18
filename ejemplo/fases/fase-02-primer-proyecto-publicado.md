@@ -6,7 +6,7 @@
 - **Dónde:** carpeta del proyecto en su portátil (fuera de este plan: leerla requiere su permiso), GitHub, CV y LinkedIn
 
 ## Objetivo
-Tener su primera prueba pública de que sabe analizar datos y explicar conclusiones. Sale de la auditoría del 2026-11-03 (criterios 2, 7 y 8). En palabras de Valeria: «quiero que mi proyecto de regresión se entienda sin que yo esté al lado explicándolo».
+Tener su primera prueba pública de que sabe analizar datos y explicar conclusiones. Sale de la auditoría del día 1 (criterios 2, 7 y 8). En palabras de Valeria: «quiero que mi proyecto de regresión se entienda sin que yo esté al lado explicándolo».
 
 ## Tareas
 
@@ -18,7 +18,7 @@ Orden previsto: F2-T5, F2-T1, F2-T2, F2-T3, F2-T4.
 - **Qué:** consultar en LinkedIn «Visualizaciones del perfil» y «Apariciones en búsquedas» de los últimos 90 días y dárselas a la IA antes de publicar el proyecto.
 - **Dónde:** su perfil de LinkedIn; se anotan en `perfil/perfil.md` → Registro de cifras, con el momento «antes de la F2»
 - **Hecho cuando:** las cifras están en el registro con fecha y periodo.
-- **Notas:** añadida el 2026-11-17 desde B-02 (D-06). Va primero aunque su número sea el último: los identificadores no se renumeran.
+- **Notas:** añadida el día 15 desde B-02 (D-06). Va primero aunque su número sea el último: los identificadores no se renumeran.
 
 ### F2-T1 · Revisar el proyecto
 - **Estado:** `pendiente`

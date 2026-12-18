@@ -62,7 +62,7 @@ Cuando algo supere lo que tu IA puede hacer, debe decírtelo y proponerte otra v
 
 ```
 plan-marca-personal/
-├── README.md
+├── README.md · README.en.md
 ├── AGENTS.md · CLAUDE.md · GEMINI.md  ← el agente lee el protocolo al abrir la carpeta
 ├── sistema/                ← igual para todos; nunca lleva datos personales
 │   ├── protocolo.md            ← cómo trabaja la IA
@@ -95,7 +95,7 @@ Si tu agente no lee las instrucciones al abrir la carpeta, empieza con: «Lee `A
 
 También puedes usarlo en un chat como Claude o ChatGPT subiendo estos archivos a un proyecto, pero el chat no puede modificar los archivos de tu carpeta. Al empezar cada conversación, sube también tus archivos personales; al terminar, la IA te entregará los que hayan cambiado para que los guardes.
 
-Para actualizar el sistema a una versión nueva, reemplaza `sistema/`, este README y los archivos `AGENTS.md`, `CLAUDE.md` y `GEMINI.md`. Tus archivos personales no se tocan.
+Para actualizar el sistema a una versión nueva, reemplaza `sistema/`, los dos README y los archivos `AGENTS.md`, `CLAUDE.md` y `GEMINI.md`. Tus archivos personales no se tocan.
 
 ## Límites
 

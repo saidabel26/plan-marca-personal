@@ -13,13 +13,13 @@ Todo lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige l
 
 Para un usuario nuevo. En este modo no se implementa ninguna mejora.
 
-Antes de la primera pregunta, avisa de la privacidad: lo que la IA lee se envía a su proveedor según las condiciones de esa herramienta.
+Lo primero es preguntar en qué idioma quiere hablar, en el idioma en que te escribió. Después, ya en ese idioma, avisa de la privacidad: lo que la IA lee se envía a su proveedor según las condiciones de esa herramienta.
 
 1. **Entrevista breve**, una pregunta cada vez:
    - Nombre con el que quiere aparecer, profesión, especialidad, nivel y formación relevante.
    - Qué quiere conseguir. Pregúntalo abierto; si necesita ejemplos, da solo los que encajen con su profesión (empleo, clientes, cambiar de área, reputación, audiencia, patrocinios…).
    - A quién quiere llegar y qué quiere que piensen de él.
-   - Idioma de la conversación e idioma de sus textos públicos, si es otro.
+   - Idioma de sus textos públicos, si es distinto del de la conversación.
    - Qué canales tiene ya, con enlaces, incluido su CV.
    - Qué trabajo tiene sin publicar y dónde está. Pide permiso antes de leerlo si está fuera de esta carpeta.
    - Cómo publica: si lo hace él o quiere que la IA lo prepare. Si trabaja con repositorios de código, cómo quiere los commits y con qué cuenta.
