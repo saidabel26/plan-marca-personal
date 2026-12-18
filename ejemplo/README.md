@@ -4,10 +4,10 @@ Valeria Ortiz es una persona ficticia: recién graduada en Estadística, sin por
 
 Es un ejemplo de uso, no el caso de alguien real. Se generó usando el sistema de verdad: un agente de IA (Claude Opus 5.5 en Claude Code) siguió `AGENTS.md` y el protocolo con las respuestas de una usuaria simulada.
 
-- **Lo que es tal cual:** los archivos de `perfil/` y `fases/`, el buzón, las decisiones y la bitácora son exactamente los que creó el agente.
+- **Lo que es tal cual:** los archivos de `perfil/` y `fases/`, el buzón, las decisiones y la bitácora son los que creó el agente. Después solo se aclararon dos frases: la del teléfono en `perfil/preferencias.md` y el encabezado de `perfil/archivos/linkedin-dia-08.md`.
 - **Lo que está resumido:** `CONVERSACION.md` no es la conversación completa, sino extractos de los momentos clave.
 - **Las fechas:** las tres sesiones se simularon el mismo día en que se publicó el sistema. En un uso real, cada archivo llevaría la fecha del día; aquí se usan «día 1», «día 8» y «día 15» para mostrar cómo se reparte el trabajo en varias semanas.
-- **Una diferencia con la versión actual:** cuando se generó, el sistema preguntaba el idioma en cuarto lugar; ahora lo pregunta al principio.
+- **Diferencias con la versión actual:** cuando se generó, el sistema preguntaba el idioma en cuarto lugar, creaba los archivos al acabar la entrevista y no mandaba leer el tablero, el buzón ni las decisiones antes de una auditoría. Ahora pregunta el idioma al principio, crea los archivos antes de la entrevista y manda leer esos tres archivos.
 
 Los enlaces apuntan a `example.com` y ningún dato es real.
 

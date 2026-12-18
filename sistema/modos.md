@@ -1,6 +1,6 @@
 # Modos de uso
 
-Todo lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige la regla 1 del protocolo: plan de ataque y visto bueno antes de implementar.
+Lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige la regla 1 del protocolo: plan de ataque y visto bueno antes de implementar.
 
 | Modo | Cuándo | Resultado |
 |---|---|---|
@@ -9,11 +9,15 @@ Todo lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige l
 | Cambio rápido | Algo pequeño y claro: un texto, un enlace roto, un color ya elegido | El cambio hecho y anotado en la bitácora |
 | Fase | Algo que necesita planificarse: un rediseño, publicar varios trabajos, abrir un canal nuevo | Una fase con tareas, ejecutada y en revisión |
 
+Lo que no es una mejora no necesita modo: una pregunta suelta se responde, y un dato nuevo del usuario se anota como dice el protocolo. Una pieza suelta de contenido (una publicación, un artículo) es un cambio rápido; una serie o un calendario de publicaciones, una fase con una tarea por pieza.
+
 ## Arranque
 
 Para un usuario nuevo. En este modo no se implementa ninguna mejora.
 
 Lo primero es preguntar en qué idioma quiere hablar, en el idioma en que te escribió. Después, ya en ese idioma, avisa de la privacidad: lo que la IA lee se envía a su proveedor según las condiciones de esa herramienta.
+
+Antes de la entrevista, crea sus archivos con `sistema/plantillas.md`: `perfil/perfil.md` (con `Arranque: en curso` hasta terminar el paso 4), `perfil/preferencias.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md`, `DECISIONES.md` y `BITACORA.md`. Guarda cada respuesta en su archivo en cuanto la recibas: si la sesión se corta, quien la retome verá qué está respondido y seguirá por lo que falte.
 
 1. **Entrevista breve**, una pregunta cada vez:
    - Nombre con el que quiere aparecer, profesión, especialidad, nivel y formación relevante.
@@ -28,16 +32,15 @@ Lo primero es preguntar en qué idioma quiere hablar, en el idioma en que te esc
    - Qué debe respetar toda mejora (estilo, tono, qué evitar) y dónde debe verse bien su trabajo.
    - Si tiene cifras de sus canales (visitas, seguidores, contactos), para tener un punto de partida. Si no tiene ningún canal ni trabajo publicado, no pasa nada: la auditoría le dirá por dónde empezar.
 2. **Revisión de sus canales**, solo lectura. Si un canal exige iniciar sesión o no puedes abrirlo, pide al usuario capturas, una exportación o el texto. Nunca inicies sesión por él.
-3. **Crear sus archivos** con `sistema/plantillas.md`, con `Arranque: en curso` en `perfil/perfil.md` hasta terminar el paso 5: `perfil/perfil.md`, `perfil/preferencias.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md`, `DECISIONES.md` y `BITACORA.md`.
-4. **Proponer 2 o 3 frases** que lo definan, basadas en lo que puede demostrar. Elige el usuario y se anota en `DECISIONES.md`.
-5. **Ofrecer una auditoría** como siguiente paso y cambiar a `Arranque: terminado`.
+3. **Proponer 2 o 3 frases** que lo definan, basadas en lo que puede demostrar. Si aún no puede demostrar nada, que digan a qué aspira y con qué base cuenta (formación, experiencia en otra área), y anota la elegida como provisional. Elige el usuario y se anota en `DECISIONES.md`.
+4. **Ofrecer una auditoría** como siguiente paso y cambiar a `Arranque: terminado`.
 
 ## Auditoría
 
 La IA analiza la presencia digital del usuario y propone qué hacer. No cambia sus canales ni su trabajo: solo analiza y anota.
 
-1. Lee `sistema/criterios.md`, `perfil/perfil.md` y `perfil/canales.md`.
-2. Revisa cada canal y evalúa cada criterio como `bien`, `mejorable`, `falta` o `sin datos`, con la evidencia concreta: qué viste y dónde. Cuentan también las estadísticas y opiniones que aporte el usuario (capturas, exportaciones, valoraciones de reclutadores, clientes o su audiencia); di de dónde sale cada dato. Si el usuario hizo una pregunta concreta, como cuál debería ser su próximo proyecto, céntrate en los criterios que la responden. Si ya hay fases pendientes en `fases/TABLERO.md`, tenlas en cuenta antes de proponer nada nuevo.
+1. Lee `sistema/criterios.md`, `perfil/perfil.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md` y `DECISIONES.md`.
+2. Revisa cada canal y evalúa cada criterio como `bien`, `mejorable`, `falta` o `sin datos`, con la evidencia concreta: qué viste y dónde. Cuentan también las estadísticas y opiniones que aporte el usuario (capturas, exportaciones, valoraciones de reclutadores, clientes o su audiencia); di de dónde sale cada dato. Si el usuario hizo una pregunta concreta, como cuál debería ser su próximo proyecto, céntrate en los criterios que la responden. Antes de proponer nada nuevo, ten en cuenta las fases pendientes, las ideas del buzón y lo que el usuario ya decidió.
 3. Entrega un informe con este formato:
 
    **Diagnóstico**
@@ -69,8 +72,8 @@ Si al planificarlo resulta más grande de lo que parecía, dilo y propón conver
 
 ## Fase
 
-1. **Si la fase no existe**, créala con la plantilla de `sistema/plantillas.md`: objetivo, tareas, quién hace cada una, dónde se toca y cuándo está hecha. Enséñasela al usuario antes de trabajar en ella.
-2. **Planning:** antes de ejecutar, explica cómo vas a atacar las tareas de esta sesión: orden, qué tocarás, qué decisiones necesitas del usuario y cómo verificarás cada una.
+1. **Si la fase no existe**, créala con la plantilla de `sistema/plantillas.md`: objetivo, tareas, quién hace cada una, dónde se toca y cuándo está hecha. Si va a cambiar un canal que tiene cifras, pon primero una tarea para anotar las de partida en `perfil/perfil.md`. Enséñasela al usuario antes de trabajar en ella.
+2. **Planning:** antes de ejecutar, explica cómo vas a atacar las tareas de esta sesión: orden, qué tocarás, qué decisiones necesitas del usuario y cómo verificarás cada una. Si alguna tarea cambia cómo se ve algo, planifícala con `sistema/reglas-de-diseno.md`.
 3. Espera el visto bueno.
 4. Ejecuta tarea por tarea, actualizando su estado al terminar cada una. Las tareas del usuario se le recuerdan, no se hacen por él.
 5. Al acabar, deja la fase `en revisión` y cuenta qué se probó y qué no.

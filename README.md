@@ -29,7 +29,7 @@ La IA analiza, recomienda y, con tu visto bueno, hace el trabajo. Las decisiones
 
 ## Cómo funciona
 
-Todo lo que pides encaja en uno de cuatro modos:
+Lo que pides encaja en uno de cuatro modos:
 
 | Modo | Cuándo | Qué hace la IA |
 |---|---|---|
@@ -74,7 +74,7 @@ plan-marca-personal/
 ├── ejemplo/                ← un caso completo con una persona ficticia
 │
 │   ── lo que sigue lo crea la IA y es solo tuyo ──
-├── perfil/                 ← quién eres, preferencias, canales y, en archivos/, tu CV, estadísticas y textos
+├── perfil/                 ← quién eres, preferencias, canales, tus auditorías y, en archivos/, tu CV, estadísticas y textos
 ├── fases/                  ← tu tablero y tus fases
 └── BUZON.md · DECISIONES.md · BITACORA.md
 ```
@@ -95,7 +95,7 @@ Si tu agente no lee las instrucciones al abrir la carpeta, empieza con: «Lee `A
 
 También puedes usarlo en un chat como Claude o ChatGPT subiendo estos archivos a un proyecto, pero el chat no puede modificar los archivos de tu carpeta. Al empezar cada conversación, sube también tus archivos personales; al terminar, la IA te entregará los que hayan cambiado para que los guardes.
 
-Para actualizar el sistema a una versión nueva, reemplaza `sistema/`, los dos README y los archivos `AGENTS.md`, `CLAUDE.md` y `GEMINI.md`. Tus archivos personales no se tocan.
+Para actualizar el sistema a una versión nueva, reemplaza `sistema/`, `ejemplo/`, los dos README, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` y, si no lo has cambiado, el `.gitignore`. Tus archivos personales no se tocan.
 
 ## Límites
 

@@ -31,7 +31,7 @@ The AI analyzes, recommends and, with your approval, does the work. The decision
 
 ## How it works
 
-Everything you ask fits one of four modes:
+What you ask fits one of four modes:
 
 | Mode | When | What the AI does |
 |---|---|---|
@@ -76,7 +76,7 @@ plan-marca-personal/
 ├── ejemplo/                ← a complete case with a fictional person (in Spanish)
 │
 │   ── what follows is created by the AI and is yours alone ──
-├── perfil/                 ← who you are, preferences, channels and, in archivos/, your CV, stats and texts
+├── perfil/                 ← who you are, preferences, channels, your audits and, in archivos/, your CV, stats and texts
 ├── fases/                  ← your board and your phases
 └── BUZON.md · DECISIONES.md · BITACORA.md  ← inbox, decisions and session log
 ```
@@ -97,7 +97,7 @@ If your agent doesn't read the instructions when it opens the folder, start with
 
 You can also use it in a chat such as Claude or ChatGPT by uploading these files to a project, but the chat can't modify the files in your folder. At the start of each conversation, also upload your personal files; at the end, the AI will give you the ones that changed so you can save them.
 
-To update the system to a new version, replace `sistema/`, the READMEs and the `AGENTS.md`, `CLAUDE.md` and `GEMINI.md` files. Your personal files are not touched.
+To update the system to a new version, replace `sistema/`, `ejemplo/`, the READMEs, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and, if you haven't changed it, `.gitignore`. Your personal files are not touched.
 
 ## Limits
 

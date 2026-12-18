@@ -11,7 +11,7 @@
 
 ## Confidencial
 - El análisis de las prácticas: datos reales de la empresa de distribución (ventas, clientes, productos). Se puede contar qué hizo y cómo, sin cifras de la empresa ni nombres de clientes.
-- Su dirección completa y su teléfono no van en ningún canal público.
+- Su dirección completa y su teléfono no van en ningún canal público (LinkedIn, GitHub). En el CV, que solo se envía en candidaturas, van el teléfono y la ciudad, sin la dirección.
 
 ## Calidad
 - CV: una página A4, legible impreso y en PDF, y con texto seleccionable para los filtros automáticos de candidaturas.

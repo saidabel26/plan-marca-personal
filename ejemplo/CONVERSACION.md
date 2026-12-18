@@ -43,7 +43,7 @@ Extractos de las tres sesiones de Valeria Ortiz (persona ficticia). Lo que dijo 
 
 **Valeria:** «Haz la fase 1.»
 
-**IA:** lee preferencias, perfil, tablero, la F1 y la última entrada de la bitácora. No puede abrir LinkedIn, así que pregunta si algo ha cambiado desde el día 3. «Nada.» Presenta el planning:
+**IA:** lee preferencias, perfil, tablero, la F1 y la última entrada de la bitácora. No puede abrir LinkedIn, así que pregunta si algo ha cambiado desde el día 1. «Nada.» Presenta el planning:
 
 - Orden: F1-T1 (CV), F1-T2 (LinkedIn) y F1-T3 (Valeria lo aplica).
 - Toca solo `perfil/archivos/`. No edita el .docx: ella pasará el texto a su Word.
@@ -52,14 +52,14 @@ Extractos de las tres sesiones de Valeria Ortiz (persona ficticia). Lo que dijo 
 
 **Valeria:** «Adelante.» Responde: automatizó el informe semanal de ventas con pandas y un dashboard de Power BI; pasó de unas 8 horas a unas 2, según su estimación revisada con su tutora; encontró clientes duplicados. «El nombre de la empresa sí; cifras de ventas y clientes, no» → D-04. Del proyecto: lineal, Ridge y Lasso con validación cruzada; el mejor, Lasso, con R² = 0,81.
 
-**IA:** escribe el CV (`cv-dia-08.md`, 326 palabras) y marca F1-T1. Avisa de lo que no tiene respaldo: Python lo tendrá con la F2; SQL no tiene prueba pública (B-01, B-03); Power BI solo está en las prácticas, que no se pueden enseñar (B-04); el R² se comprobará en la F2. Valeria da el visto bueno al CV. Escribe los textos de LinkedIn (`linkedin-dia-08.md`) y marca F1-T2. Deja en el buzón una idea que no le pidieron (B-05: «Open to Work»).
+**IA:** escribe el CV (`cv-dia-08.md`, 326 palabras). Avisa de lo que no tiene respaldo: Python lo tendrá con la F2; SQL no tiene prueba pública (B-01, B-03); Power BI solo está en las prácticas, que no se pueden enseñar (B-04); el R² se comprobará en la F2. Valeria da el visto bueno al CV y la IA marca F1-T1. Escribe los textos de LinkedIn (`linkedin-dia-08.md`). Deja en el buzón una idea que no le pidieron (B-05: «Open to Work»).
 
 **IA, antes de que publique:** le enseña el contenido exacto y dónde va cada texto:
 - Titular: «Analista de datos junior | Estadística | Python (pandas), SQL y Power BI».
 - «Acerca de» completo, el puesto de las prácticas con su descripción, la formación y las siete aptitudes en orden.
 Pregunta si es exactamente eso lo que va a publicar.
 
-**Valeria:** «Sí, lo pongo ahora.» Al rato pega el titular y el «Acerca de» tal como se ven en su perfil, y dice que ya ha actualizado el Word.
+**Valeria:** «Sí, lo pongo ahora.» Con ese sí, la IA marca F1-T2. Al rato pega el titular y el «Acerca de» tal como se ven en su perfil, y dice que ya ha actualizado el Word.
 
 **IA:** compara lo pegado con lo aprobado: coincide. Marca F1-T3 y deja la F1 `en revisión`. Cuenta lo que comprobó (CV contra LinkedIn y lo pegado contra lo aprobado) y lo que no (no ha visto el perfil publicado ni el PDF; la prueba de claridad con 2 o 3 personas le toca a ella).
 

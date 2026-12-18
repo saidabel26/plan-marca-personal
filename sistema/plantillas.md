@@ -105,12 +105,13 @@ Arranque: en curso
 - **Qué:** <lo que hay que hacer>
 - **Dónde:** <archivos, páginas o canales que se tocan>
 - **Hecho cuando:** <condiciones comprobables>
+- **Notas:** <qué falta si queda a medias y lo que convenga saber al retomarla>
 
 ## Verificación de la fase
 <cómo se comprueba el conjunto>
 
 ## Revisión del usuario
-<el usuario anota aquí lo que aprueba, lo que quiere cambiar y la fecha>
+<lo que el usuario aprueba o quiere cambiar, con sus palabras y la fecha; lo anota la IA cuando él lo dice>
 ```
 
 ## `BUZON.md`

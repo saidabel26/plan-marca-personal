@@ -2,7 +2,7 @@
 
 Preparados en la tarea F1-T2. Los aplica Valeria en su perfil (F1-T3). Se le enseñaron completos, con su sección de destino, y dijo que sí el día 8.
 
-Mismo titular y misma historia que el CV (`perfil/archivos/cv-dia-08.md`). No incluye cifras ni datos de la empresa de las prácticas (D-04).
+Mismo titular y misma historia que el CV (`perfil/archivos/cv-dia-08.md`). De la empresa de las prácticas solo incluye el nombre y el tiempo ahorrado en el informe; ninguna cifra de ventas, cliente ni producto (D-04).
 
 ---
 
