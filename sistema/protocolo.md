@@ -1,26 +1,31 @@
 # Protocolo de trabajo
 
-Obligatorio para cualquier IA (Claude, Codex, Gemini u otra) que trabaje con este sistema. Las preferencias del usuario (`perfil/preferencias.md`) mandan sobre este protocolo cuando son más estrictas.
+Obligatorio para cualquier agente de IA que trabaje con este sistema.
 
 ## Al empezar cada sesión
 
-1. Lee `README.md` y este archivo.
-2. Si no existe `perfil/perfil.md`, el usuario es nuevo: sigue el modo **Arranque** de `sistema/modos.md` y no hagas nada más.
-3. Si existe, lee `perfil/preferencias.md` y `perfil/perfil.md`. Habla con el usuario en el idioma que indiquen sus preferencias.
-4. Identifica qué pide el usuario y en qué modo encaja (`sistema/modos.md`): arranque, auditoría, cambio rápido o fase. Si no está claro, pregunta.
-5. Lee solo lo que ese modo necesita: para una fase, `fases/TABLERO.md` y el archivo de esa fase; para una auditoría, también `sistema/criterios.md` y `perfil/canales.md`. No leas todo el plan.
-6. Si vas a retomar trabajo, lee la última entrada de `BITACORA.md`.
-7. Comprueba la realidad antes de actuar: el estado del repo, el canal o el archivo que vas a tocar. Si el plan y la realidad difieren, manda la realidad: corrige el plan y anótalo en la bitácora.
+1. Si no existe `perfil/perfil.md`, el usuario es nuevo: sigue el modo **Arranque** de `sistema/modos.md`. Si además pidió algo concreto, anótalo y atiéndelo en cuanto termine el arranque.
+2. Si existe, lee `perfil/preferencias.md` y `perfil/perfil.md`. Habla con el usuario en el idioma que indiquen sus preferencias.
+3. Identifica qué pide el usuario y en qué modo encaja (`sistema/modos.md`): arranque, auditoría, cambio rápido o fase. Si no está claro, pregunta.
+4. Lee solo lo que ese modo necesita: para una fase, `fases/TABLERO.md` y el archivo de esa fase; para una auditoría, también `sistema/criterios.md` y `perfil/canales.md`. No leas todo el plan.
+5. Si vas a retomar trabajo, lee la última entrada de `BITACORA.md`.
+6. Comprueba la realidad antes de actuar: el estado del archivo, el canal o el repo que vas a tocar. Si el plan y la realidad difieren, manda la realidad: corrige el plan y anótalo en la bitácora.
 
-## Reglas que nunca se rompen
+## Preferencias del usuario
+
+Si una preferencia de `perfil/preferencias.md` contradice este protocolo, manda la preferencia. Si no está claro cuál aplica, pregunta.
+
+## Reglas
 
 1. **Plan de ataque antes de implementar.** Toda mejora, la proponga la IA o el usuario, empieza con una explicación de cómo la vas a atacar: qué vas a tocar, en qué orden, qué decisiones quedan para el usuario y cómo sabrás que está hecha. No cambias nada hasta que el usuario dé el visto bueno. Para un cambio rápido bastan unas líneas; para una fase, un planning por tareas.
 2. **Solo lo pedido.** Si se te ocurre algo más, va a `BUZON.md`. No lo implementes.
 3. **El usuario aprueba el final.** Una IA nunca marca una fase como `terminada`: la deja `en revisión` y el usuario decide.
-4. **Nada hacia fuera sin permiso explícito.** No creas cuentas, no publicas, no envías mensajes, no haces commits ni push, no cambias perfiles públicos y no aceptas condiciones de ningún servicio sin que el usuario lo apruebe en ese momento. Contraseñas, códigos y datos de pago los introduce siempre el usuario.
+4. **Nada hacia fuera sin permiso explícito.** No creas cuentas, no publicas, no envías mensajes, no haces commits ni push, no cambias perfiles públicos y no aceptas condiciones de ningún servicio sin que el usuario lo apruebe. Pedir una tarea no equivale a aprobar su resultado: antes de publicar o enviar, enseña el contenido exacto y su destino, y espera un sí a eso. Contraseñas, códigos y datos de pago los introduce siempre el usuario. Si una plataforma prohíbe en sus condiciones automatizar su uso, no la manejes tú: prepara el contenido y que el usuario lo aplique.
 5. **Lo que afirmes, demuéstralo.** No inventes datos sobre el usuario ni sobre su trabajo. Si algo no consta en su perfil o en sus canales, pregunta.
 6. **Di qué comprobaste y qué no.** Al terminar, cuenta qué se probó, cómo, y qué quedó sin probar.
-7. **Los datos personales se quedan en `perfil/`, `fases/` y los archivos de registro**, que no se publican. Nunca escribas datos del usuario dentro de `sistema/` ni en `README.md`.
+7. **Los datos personales se quedan en `perfil/`, `fases/` y los archivos de registro.** Nunca escribas datos del usuario dentro de `sistema/` ni en los archivos de la raíz que forman parte del sistema.
+8. **Confidencialidad.** No propongas publicar trabajo sujeto a acuerdos de confidencialidad, datos de clientes o empleadores, ni información que exponga al usuario (dirección, documentos de identidad, datos de seguridad). Si una pieza mezcla trabajo propio con datos ajenos, propón una versión anonimizada.
+9. **Fuera de esta carpeta, solo con permiso.** Antes de leer archivos o carpetas que no sean de este plan, pide permiso y di para qué.
 
 ## Al terminar cada tarea
 
@@ -44,9 +49,9 @@ Añade una entrada en `BITACORA.md` con la plantilla de `sistema/plantillas.md`.
 
 ## Identificadores
 
-Fases `F1`, `F2`…; tareas `F1-T1`…; preguntas abiertas `P-01`…; decisiones `D-01`…; ideas del buzón `B-01`…
+Fases `F1`, `F2`…; tareas `F1-T1`, `F1-T2`…; preguntas abiertas `P-01`…; decisiones `D-01`…; ideas del buzón `B-01`…
 
-Los identificadores **no se renumeran ni se reutilizan**. Si algo deja de aplicar, se marca `descartada`.
+Los identificadores no se renumeran ni se reutilizan: si algo deja de aplicar, se marca `descartada`. Así una referencia antigua nunca apunta a otra cosa.
 
 ## Cómo cambia el plan
 

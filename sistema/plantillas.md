@@ -8,7 +8,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 # Perfil de <nombre>
 
 ## Quién es
-<profesión, especialidad, nivel, formación relevante>
+<nombre con el que aparece, profesión, especialidad, nivel y formación relevante>
 
 ## Objetivo
 <qué quiere conseguir con su presencia digital>
@@ -17,7 +17,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 <a quién quiere llegar y qué reacción busca>
 
 ## La frase que lo define
-- **Frase elegida:** <frase> (D-NN)
+- **Frase elegida:** <frase> (D-<nn>)
 - **Cómo se usa:** sobre todo como criterio para decidir qué mostrar y qué destacar.
 
 ## Roles o clientes a los que aspira
@@ -29,7 +29,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 
 ## Cómo se sabe que funcionó
 ### Registro de cifras
-| Fecha | Momento | Periodo | Visitas | Otras cifras |
+| Fecha | Momento (por ejemplo, antes de la F2) | Periodo | Visitas | Otras cifras |
 |---|---|---|---|---|
 
 ### Registro de contactos
@@ -46,11 +46,14 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 - Idioma: <idioma>
 - <otras preferencias>
 
-## Repos y publicación
-- <cómo se hacen los commits, qué cuenta usar, qué no se publica>
+## Publicación
+- <idioma de los textos públicos, quién publica y, si trabaja con repositorios, cómo se hacen los commits y con qué cuenta>
+
+## Confidencial
+- <lo que nunca se publica>
 
 ## Calidad
-- <modelo de IA preferido, dispositivos donde todo debe funcionar, etc.>
+- <dónde y en qué formatos debe verse bien su trabajo, y otras exigencias>
 
 ## Dónde está cada cosa
 | Qué | Dónde |
@@ -82,7 +85,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 ## `fases/fase-NN-<tema>.md`
 
 ```markdown
-# Fase N — <título>
+# Fase <n> — <título>
 
 - **Estado:** `pendiente`
 - **Tamaño:** <pequeño, mediano o grande>
@@ -94,8 +97,9 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 
 ## Tareas
 
-### FN-T1 · <título>
+### F<n>-T1 · <título>
 - **Estado:** `pendiente`
+- **Quién:** <la IA, el usuario o ambos>
 - **Qué:** <lo que hay que hacer>
 - **Dónde:** <archivos, páginas o canales que se tocan>
 - **Hecho cuando:** <condiciones comprobables>

@@ -7,26 +7,29 @@ Son los mismos para cualquier profesión; lo que cambia son los canales y las pr
 ## Los criterios
 
 1. **Claridad.** Quien no conoce al usuario entiende en 30 segundos qué hace y en qué es fuerte. Se apoya en una frase que lo define (`perfil/perfil.md`).
-   - Se comprueba con la prueba de los 30 segundos: 2 o 3 personas miran su canal principal y dicen qué hace.
+   - La IA hace una primera comprobación: resume lo que entiende de su canal principal tras una lectura rápida y lo compara con la frase.
+   - La comprobación de verdad la hace el usuario: 2 o 3 personas que no lo conocen miran su canal principal y dicen qué hace.
 2. **Pruebas.** Cada habilidad, rol o logro que se afirma enlaza a un trabajo que lo demuestra: un proyecto, una pieza, un informe, un certificado verificable.
-3. **Coherencia.** Todos los canales cuentan la misma historia: mismo titular, mismos roles, misma foto o identidad visual, datos actualizados por igual.
-4. **Descubribilidad.** Lo encuentran quienes lo buscan: perfiles completos, palabras clave de su sector en titulares y descripciones, títulos y descripciones claros en cada trabajo publicado, enlaces cruzados entre canales y, si tiene web, lo básico de SEO (título, descripción, imagen para compartir, carga rápida).
-5. **Actualidad.** Hay actividad reciente y nada desactualizado: el último trabajo visible es reciente, no hay enlaces rotos ni datos viejos.
+3. **Coherencia.** Todos los canales, incluido el CV, cuentan la misma historia: mismo titular, mismos roles, misma identidad visual y datos actualizados por igual.
+4. **Descubribilidad.** Lo encuentran quienes lo buscan: perfiles completos, palabras clave de su sector en titulares y descripciones, títulos y descripciones claros en cada trabajo publicado, enlaces cruzados entre canales y, si tiene web, lo básico de SEO (título, descripción, imagen para compartir y carga rápida).
+5. **Actualidad.** Hay actividad reciente y nada desactualizado: el último trabajo visible es reciente y no hay enlaces rotos ni datos viejos.
 6. **Canales adecuados.** Está donde su sector busca talento y donde se ve su tipo de trabajo, sin dispersarse en canales que no puede mantener.
 7. **Diferenciación.** Hay algo memorable y propio, sin saturar: una forma original de presentar su trabajo, un proyecto con un enfoque poco común, una voz reconocible.
 8. **Siguiente paso.** Lo que puede demostrar hoy cubre los roles o clientes a los que aspira. Si no, el hueco dice cuál debería ser su próximo proyecto.
-9. **Resultados.** Se sabe si funciona: hay cifras de visitas o contactos con las que comparar antes y después de cada cambio grande.
+9. **Resultados.** Se sabe si funciona: hay cifras de visitas o contactos para comparar antes y después de cada cambio grande. Si la IA no tiene acceso a ellas, marca el criterio como `sin datos` y le dice al usuario dónde consultarlas en cada canal.
 
 ## Canales y pruebas habituales por profesión
 
-| Profesión | Canales donde suele buscarse talento o verse el trabajo | Pruebas que cuentan |
-|---|---|---|
-| Desarrollo de software | GitHub, portafolio web, LinkedIn | Repos con README claro, demos en vivo, apps publicadas |
-| Análisis y ciencia de datos | GitHub, Kaggle, portafolio, LinkedIn | Notebooks con conclusiones, dashboards publicados, informes con datos reales |
-| Ciberseguridad | LinkedIn, blog propio, GitHub, plataformas de CTF y laboratorios | Writeups de retos, herramientas propias, certificaciones verificables |
-| Diseño gráfico y de interfaces | Behance, Dribbble, portafolio, LinkedIn | Casos de estudio con el proceso, no solo el resultado |
-| Modelado y arte 3D | ArtStation, Sketchfab, Instagram, portafolio | Renders, modelos visibles en 3D, desgloses de malla y texturas |
-| Contenido y redes | La propia red, portafolio, LinkedIn | Publicaciones con métricas, campañas con resultados |
+En todas las profesiones cuentan un perfil de LinkedIn y un CV coherentes con el resto.
+
+| Profesión | Canales donde suele verse el trabajo | Pruebas que cuentan | Cuidado con |
+|---|---|---|---|
+| Desarrollo de software | GitHub, portafolio web | Repos con README claro, demos en vivo, apps publicadas | Código de empleadores o clientes |
+| Análisis y ciencia de datos | GitHub, Kaggle, portafolio | Notebooks con conclusiones, dashboards publicados, informes con datos públicos | Datos reales de empresas |
+| Ciberseguridad | Blog propio, GitHub, plataformas de CTF y laboratorios | Writeups de retos, herramientas propias, certificaciones verificables | Retos aún activos, datos de clientes, exponer su propia huella |
+| Diseño gráfico y de interfaces | Behance, Dribbble, portafolio | Casos de estudio con el proceso, no solo el resultado | Trabajos bajo acuerdo de confidencialidad |
+| Modelado y arte 3D | ArtStation, Sketchfab, Instagram, portafolio | Renders, modelos visibles en 3D, desgloses de malla y texturas | Assets de clientes sin permiso |
+| Contenido y redes | La propia red, portafolio | Publicaciones con métricas, campañas con resultados | Métricas de clientes sin permiso |
 
 ## Cómo se sugiere el siguiente proyecto (criterio 8)
 
