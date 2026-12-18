@@ -21,7 +21,7 @@ Para cualquier tarea que cambie cómo se ve algo: una web, un perfil, una portad
 
 ## Cómo se usa una herramienta externa
 
-- **Si la IA puede manejar el navegador del usuario:** abre la herramienta, escribe el prompt y enseña capturas del resultado.
+- **Si la IA puede manejar el navegador del usuario y él le da permiso expreso para esa herramienta:** abre la herramienta, escribe el prompt y enseña capturas del resultado.
 - **Si no puede:** escribe el prompt, el usuario lo pega en la herramienta y devuelve una captura o el archivo.
 
 Antes de publicar algo hecho con el plan gratuito de una herramienta, comprueba si ese plan permite el uso comercial y avisa al usuario si no.

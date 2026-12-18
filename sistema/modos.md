@@ -13,6 +13,8 @@ Todo lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige l
 
 Para un usuario nuevo. En este modo no se implementa ninguna mejora.
 
+Antes de la primera pregunta, avisa de la privacidad: lo que la IA lee se envía a su proveedor según las condiciones de esa herramienta.
+
 1. **Entrevista breve**, una pregunta cada vez:
    - Nombre con el que quiere aparecer, profesión, especialidad, nivel y formación relevante.
    - Qué quiere conseguir: empleo, clientes, cambiar de área, reputación…
@@ -22,12 +24,12 @@ Para un usuario nuevo. En este modo no se implementa ninguna mejora.
    - Qué trabajo tiene sin publicar y dónde está. Pide permiso antes de leerlo si está fuera de esta carpeta.
    - Cómo publica: si lo hace él o quiere que la IA lo prepare. Si trabaja con repositorios de código, cómo quiere los commits y con qué cuenta.
    - Qué es confidencial y nunca se publica.
+   - Qué debe respetar toda mejora (estilo, tono, qué evitar) y dónde debe verse bien su trabajo.
    - Si tiene cifras de visitas o contactos de sus canales, para tener un punto de partida.
 2. **Revisión de sus canales**, solo lectura. Si un canal exige iniciar sesión o no puedes abrirlo, pide al usuario capturas, una exportación o el texto. Nunca inicies sesión por él.
 3. **Crear sus archivos** con `sistema/plantillas.md`: `perfil/perfil.md`, `perfil/preferencias.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md`, `DECISIONES.md` y `BITACORA.md`.
-4. **Proponer 2 o 3 frases** que lo definan, basadas en lo que puede demostrar. Elige el usuario.
-5. **Avisar de la privacidad:** lo que la IA lee se envía a su proveedor según las condiciones de esa herramienta.
-6. **Ofrecer una auditoría** como siguiente paso.
+4. **Proponer 2 o 3 frases** que lo definan, basadas en lo que puede demostrar. Elige el usuario y se anota en `DECISIONES.md`.
+5. **Ofrecer una auditoría** como siguiente paso.
 
 ## Auditoría
 
@@ -49,7 +51,7 @@ La IA analiza la presencia digital del usuario y propone qué hacer. Solo lectur
    - **Canales nuevos:** dónde debería estar y qué publicar ahí. Crear la cuenta lo hace el usuario.
 
    Cada propuesta lleva: qué es, por qué (qué criterio mejora), impacto (alto, medio o bajo), esfuerzo (pequeño, mediano o grande) y quién la haría (la IA, el usuario o ambos).
-4. **El usuario elige.** Lo elegido pasa a fase nueva o a cambio rápido. Lo que quiera guardar para después va al buzón. Lo descartado no se anota.
+4. **El usuario elige.** Lo elegido se anota en `DECISIONES.md` y pasa a fase nueva o a cambio rápido. Lo que quiera guardar para después va al buzón. Lo descartado no se anota.
 5. Si el usuario quiere, guarda el informe en `perfil/auditorias/AAAA-MM-DD.md` para compararlo con la siguiente auditoría.
 
 ## Cambio rápido

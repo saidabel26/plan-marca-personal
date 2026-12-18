@@ -37,7 +37,7 @@ Otras reglas del [protocolo](sistema/protocolo.md):
 - **Tú das cada fase por terminada.** La IA la deja «en revisión» y tú decides.
 - **Nada hacia fuera sin tu permiso:** ni cuentas nuevas, ni publicaciones, ni commits. Antes de publicar algo, te enseña exactamente qué y dónde.
 - **Confidencialidad:** no propone publicar trabajo de clientes, empleadores o bajo acuerdo de confidencialidad.
-- **Pruebas antes que afirmaciones:** no inventa nada sobre ti, y todo lo que muestra enlaza a un trabajo que lo demuestra.
+- **Pruebas antes que afirmaciones:** no inventa nada sobre ti, y cada habilidad que muestres debe enlazar a un trabajo que la demuestre.
 - **Solo lo que pediste.** Las ideas nuevas van a un buzón.
 
 ## Estructura
@@ -53,23 +53,23 @@ plan-marca-personal/
 │   ├── reglas-de-diseno.md     ← cómo se trabaja cualquier cambio visual
 │   └── plantillas.md           ← esqueletos de tus archivos personales
 │
-│   ── lo que sigue lo crea la IA, es solo tuyo y git lo ignora ──
+│   ── lo que sigue lo crea la IA y es solo tuyo: no se sube aunque publiques la carpeta ──
 ├── perfil/                 ← quién eres, preferencias, canales
 ├── fases/                  ← tu tablero y tus fases
 └── BUZON.md · DECISIONES.md · BITACORA.md
 ```
 
-Como git ignora tus archivos personales, haz copia de seguridad de ellos o guárdalos también en un repositorio privado si quieres historial o usarlos en varios equipos.
+Tus archivos personales no se suben a ningún sitio. Haz copia de seguridad de la carpeta para no perderlos, o guárdalos en un repositorio privado si usas git y quieres historial.
 
 ## Cómo empezar
 
-1. Descarga o clona este repo en una carpeta tuya.
-2. Abre un agente de IA en esa carpeta: Claude Code, Codex, Gemini CLI, Cursor u otro que lea y escriba archivos.
+1. Descarga este repo (en GitHub, botón **Code → Download ZIP**) y descomprímelo en una carpeta tuya. Si usas git, también puedes clonarlo.
+2. Abre un agente de IA en esa carpeta, es decir, una IA a la que das permiso para leer y escribir los archivos de esa carpeta: Claude Code, Codex, Gemini CLI, Cursor u otro. Algunos funcionan desde una app de escritorio, sin terminal.
 3. Dile lo que quieras. La primera vez, el agente verá que no tienes perfil y empezará por la entrevista.
 
 Si tu agente no lee las instrucciones al abrir la carpeta, empieza con: «Lee `AGENTS.md` y sigue el protocolo».
 
-También puedes usarlo en un chat como Claude o ChatGPT subiendo estos archivos a un proyecto, pero el chat no puede guardar archivos: tendrás que copiar tú los cambios que proponga.
+También puedes usarlo en un chat como Claude o ChatGPT subiendo estos archivos a un proyecto, pero el chat no puede modificar los archivos de tu carpeta: tendrás que copiar tú los cambios que proponga.
 
 ## Límites
 
