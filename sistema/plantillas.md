@@ -7,6 +7,8 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 ```markdown
 # Perfil de <nombre>
 
+Arranque: en curso
+
 ## Quién es
 <nombre con el que aparece, profesión, especialidad, nivel y formación relevante>
 
@@ -29,7 +31,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 
 ## Cómo se sabe que funcionó
 ### Registro de cifras
-| Fecha | Momento (por ejemplo, antes de la F2) | Periodo | Visitas | Otras cifras |
+| Fecha | Momento (por ejemplo, antes de la F2) | Periodo | Visitas o visualizaciones | Otras cifras |
 |---|---|---|---|---|
 
 ### Registro de contactos
@@ -142,7 +144,7 @@ Esqueletos de los archivos personales. La IA los crea en el modo Arranque o cuan
 Una entrada por sesión, la más reciente arriba.
 
 ## AAAA-MM-DD · <IA y modelo>
-- Modo: <arranque, auditoría, cambio rápido o fase N>
+- Modo: <arranque, auditoría, cambio rápido o fase N; si hubo varios, todos>
 - Hecho: …
 - A medias: … (qué falta exactamente y dónde se quedó)
 - Probado: … (qué y cómo) / Sin probar: …

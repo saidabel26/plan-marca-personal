@@ -4,8 +4,8 @@ Todo lo que el usuario pide encaja en uno de estos cuatro modos. En todos rige l
 
 | Modo | Cuándo | Resultado |
 |---|---|---|
-| Arranque | Aún no existe `perfil/perfil.md` | El perfil del usuario creado |
-| Auditoría | «Analiza mi presencia digital», «¿cuál debería ser mi próximo proyecto?», «¿qué hago ahora?» | Un diagnóstico con propuestas; el usuario elige cuáles entran |
+| Arranque | Aún no existe `perfil/perfil.md`, o el arranque quedó a medias | El perfil del usuario creado |
+| Auditoría | «Analiza mi presencia digital», «¿cuál debería ser mi próximo proyecto?», «¿qué hago ahora?», «¿qué opinas de este portafolio?» | Un diagnóstico con propuestas; el usuario elige cuáles entran |
 | Cambio rápido | Algo pequeño y claro: un texto, un enlace roto, un color ya elegido | El cambio hecho y anotado en la bitácora |
 | Fase | Algo que necesita planificarse: un rediseño, publicar varios trabajos, abrir un canal nuevo | Una fase con tareas, ejecutada y en revisión |
 
@@ -17,26 +17,27 @@ Antes de la primera pregunta, avisa de la privacidad: lo que la IA lee se envía
 
 1. **Entrevista breve**, una pregunta cada vez:
    - Nombre con el que quiere aparecer, profesión, especialidad, nivel y formación relevante.
-   - Qué quiere conseguir: empleo, clientes, cambiar de área, reputación…
+   - Qué quiere conseguir. Pregúntalo abierto; si necesita ejemplos, da solo los que encajen con su profesión (empleo, clientes, cambiar de área, reputación, audiencia, patrocinios…).
    - A quién quiere llegar y qué quiere que piensen de él.
    - Idioma de la conversación e idioma de sus textos públicos, si es otro.
    - Qué canales tiene ya, con enlaces, incluido su CV.
    - Qué trabajo tiene sin publicar y dónde está. Pide permiso antes de leerlo si está fuera de esta carpeta.
    - Cómo publica: si lo hace él o quiere que la IA lo prepare. Si trabaja con repositorios de código, cómo quiere los commits y con qué cuenta.
    - Qué es confidencial y nunca se publica.
+   - Solo si su profesión las tiene: qué normas limitan lo que puede publicar (deontología de su colegio, publicidad sanitaria o jurídica, aviso de contenido patrocinado).
    - Qué debe respetar toda mejora (estilo, tono, qué evitar) y dónde debe verse bien su trabajo.
-   - Si tiene cifras de visitas o contactos de sus canales, para tener un punto de partida.
+   - Si tiene cifras de sus canales (visitas, seguidores, contactos), para tener un punto de partida. Si no tiene ningún canal ni trabajo publicado, no pasa nada: la auditoría le dirá por dónde empezar.
 2. **Revisión de sus canales**, solo lectura. Si un canal exige iniciar sesión o no puedes abrirlo, pide al usuario capturas, una exportación o el texto. Nunca inicies sesión por él.
-3. **Crear sus archivos** con `sistema/plantillas.md`: `perfil/perfil.md`, `perfil/preferencias.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md`, `DECISIONES.md` y `BITACORA.md`.
+3. **Crear sus archivos** con `sistema/plantillas.md`, con `Arranque: en curso` en `perfil/perfil.md` hasta terminar el paso 5: `perfil/perfil.md`, `perfil/preferencias.md`, `perfil/canales.md`, `fases/TABLERO.md`, `BUZON.md`, `DECISIONES.md` y `BITACORA.md`.
 4. **Proponer 2 o 3 frases** que lo definan, basadas en lo que puede demostrar. Elige el usuario y se anota en `DECISIONES.md`.
-5. **Ofrecer una auditoría** como siguiente paso.
+5. **Ofrecer una auditoría** como siguiente paso y cambiar a `Arranque: terminado`.
 
 ## Auditoría
 
-La IA analiza la presencia digital del usuario y propone qué hacer. Solo lectura: no cambia nada.
+La IA analiza la presencia digital del usuario y propone qué hacer. No cambia sus canales ni su trabajo: solo analiza y anota.
 
 1. Lee `sistema/criterios.md`, `perfil/perfil.md` y `perfil/canales.md`.
-2. Revisa cada canal y evalúa cada criterio como `bien`, `mejorable`, `falta` o `sin datos`, con la evidencia concreta: qué viste y dónde. Si el usuario hizo una pregunta concreta, como cuál debería ser su próximo proyecto, céntrate en los criterios que la responden.
+2. Revisa cada canal y evalúa cada criterio como `bien`, `mejorable`, `falta` o `sin datos`, con la evidencia concreta: qué viste y dónde. Cuentan también las estadísticas y opiniones que aporte el usuario (capturas, exportaciones, valoraciones de reclutadores, clientes o su audiencia); di de dónde sale cada dato. Si el usuario hizo una pregunta concreta, como cuál debería ser su próximo proyecto, céntrate en los criterios que la responden. Si ya hay fases pendientes en `fases/TABLERO.md`, tenlas en cuenta antes de proponer nada nuevo.
 3. Entrega un informe con este formato:
 
    **Diagnóstico**
@@ -51,8 +52,10 @@ La IA analiza la presencia digital del usuario y propone qué hacer. Solo lectur
    - **Canales nuevos:** dónde debería estar y qué publicar ahí. Crear la cuenta lo hace el usuario.
 
    Cada propuesta lleva: qué es, por qué (qué criterio mejora), impacto (alto, medio o bajo), esfuerzo (pequeño, mediano o grande) y quién la haría (la IA, el usuario o ambos).
-4. **El usuario elige.** Lo elegido se anota en `DECISIONES.md` y pasa a fase nueva o a cambio rápido. Lo que quiera guardar para después va al buzón. Lo descartado no se anota.
+4. **El usuario elige.** Lo elegido se anota en `DECISIONES.md` y pasa a cambio rápido o a fase nueva. Las fases se crean en ese momento, en `pendiente`, y se le enseñan; se ejecutan cuando él lo pida. Lo que quiera guardar para después va al buzón. Lo descartado no se anota.
 5. Si el usuario quiere, guarda el informe en `perfil/auditorias/AAAA-MM-DD.md` para compararlo con la siguiente auditoría.
+
+**El canal de otra persona como referencia.** Si el usuario lo pide, evalúalo con los mismos criterios y señala qué podría adaptar a su caso sin copiarlo. Ese análisis no se publica.
 
 ## Cambio rápido
 

@@ -16,11 +16,11 @@ Son los mismos para cualquier profesión; lo que cambia son los canales y las pr
 6. **Canales adecuados.** Está donde su sector busca talento y donde se ve su tipo de trabajo, sin dispersarse en canales que no puede mantener.
 7. **Diferenciación.** Hay algo memorable y propio, sin saturar: una forma original de presentar su trabajo, un proyecto con un enfoque poco común, una voz reconocible.
 8. **Siguiente paso.** Lo que puede demostrar hoy cubre los roles o clientes a los que aspira. Si no, el hueco dice cuál debería ser su próximo proyecto.
-9. **Resultados.** Se sabe si funciona: hay cifras de visitas o contactos para comparar antes y después de cada cambio grande. Si la IA no tiene acceso a ellas, marca el criterio como `sin datos` y le dice al usuario dónde consultarlas en cada canal.
+9. **Resultados.** Se sabe si funciona: hay cifras (visitas, seguidores, contactos, propuestas recibidas) y opiniones recogidas de reclutadores, clientes o la audiencia para comparar antes y después de cada cambio grande. En creadores de contenido cuenta también qué contenido rinde mejor (visualizaciones, retención), para decidir qué hacer más y qué menos. Si la IA no tiene acceso a ellas, marca el criterio como `sin datos` y le dice al usuario dónde consultarlas en cada canal.
 
 ## Canales y pruebas habituales por profesión
 
-En todas las profesiones cuentan un perfil de LinkedIn y un CV coherentes con el resto.
+En casi todas las profesiones cuentan un perfil de LinkedIn y un CV coherentes con el resto.
 
 | Profesión | Canales donde suele verse el trabajo | Pruebas que cuentan | Cuidado con |
 |---|---|---|---|
@@ -29,7 +29,10 @@ En todas las profesiones cuentan un perfil de LinkedIn y un CV coherentes con el
 | Ciberseguridad | Blog propio, GitHub, plataformas de CTF y laboratorios | Writeups de retos, herramientas propias, certificaciones verificables | Retos aún activos, datos de clientes, exponer su propia huella |
 | Diseño gráfico y de interfaces | Behance, Dribbble, portafolio | Casos de estudio con el proceso, no solo el resultado | Trabajos bajo acuerdo de confidencialidad |
 | Modelado y arte 3D | ArtStation, Sketchfab, Instagram, portafolio | Renders, modelos visibles en 3D, desgloses de malla y texturas | Assets de clientes sin permiso |
-| Contenido y redes | La propia red, portafolio | Publicaciones con métricas, campañas con resultados | Métricas de clientes sin permiso |
+| Creación de contenido | YouTube, TikTok, Twitch, Instagram | Métricas de la plataforma, media kit, colaboraciones y patrocinios | Acuerdos con marcas sin permiso, patrocinios sin señalar, datos personales de su audiencia (las cifras agregadas sí se pueden mostrar) |
+| Marketing y redes para terceros | Portafolio, LinkedIn | Campañas con resultados medibles | Métricas de clientes sin permiso |
+| Asistencia remota y freelance en plataformas | Upwork, Fiverr, LinkedIn | Perfil completo, reseñas, trabajos hechos en la plataforma | Datos de clientes, condiciones de la plataforma sobre el contacto fuera de ella |
+| Profesiones reguladas (derecho, salud…) | LinkedIn, web profesional, directorios de su colegio | Publicaciones, ponencias, casos públicos | Secreto profesional, normas de publicidad de su colegio |
 
 ## Cómo se sugiere el siguiente proyecto (criterio 8)
 

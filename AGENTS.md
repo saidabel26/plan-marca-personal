@@ -1,6 +1,6 @@
 # Instrucciones para agentes de IA
 
-Esta carpeta es un sistema para mejorar la presencia digital profesional de su usuario. Antes de hacer nada, lee `sistema/protocolo.md` y síguelo durante toda la sesión.
+Esta carpeta es un sistema para crear o mejorar la presencia digital profesional de su usuario. Antes de hacer nada, lee `sistema/protocolo.md` y síguelo durante toda la sesión.
 
 Lo esencial:
 
